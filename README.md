@@ -7,9 +7,6 @@
 [![Next.js 16.4.6](https://img.shields.io/badge/Next.js-16.4.6-black?logo=nextdotjs)](https://moonetix.com/academy/integrations/nextjs-react-offerwall)
 [![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://moonetix.com/industries/web-apps)
 [![docs: docs.moonetix.com](https://img.shields.io/badge/docs-docs.moonetix.com-004ABB)](https://docs.moonetix.com/offerwall-link)
-[![get keys: moonetix.com](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-offerwall-nextjs-starter)
-
-> **Get your App ID and keys: sign up free at [https://moonetix.com/register](https://moonetix.com/register?from=github-offerwall-nextjs-starter)**
 
 Moonetix is an affiliate network. You add its offerwall to your app, your users earn your own currency (coins, points, gems) by completing offers, and you earn for every completed offer. This starter is a working Next.js App Router project with the whole loop wired up: it signs the offerwall link for the signed-in user, shows the wall, and receives the signed postback that credits or reverses coins.
 
@@ -195,7 +192,3 @@ Free tools that help: the [offerwall link builder](https://moonetix.com/tools/of
 ## License
 
 [MIT](LICENSE). Copyright (c) 2026 Moonetix.
-
----
-
-**Ready to go live? Get your App ID and keys: sign up free at [https://moonetix.com/register](https://moonetix.com/register?from=github-offerwall-nextjs-starter)**
