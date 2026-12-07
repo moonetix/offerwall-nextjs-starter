@@ -33,7 +33,7 @@ Fill in `.env.local`:
 | --- | --- | --- | --- |
 | `MOONETIX_APP_ID` | yes | none | App ID. Dashboard: Offerwalls, your offerwall, Integration. |
 | `MOONETIX_LINK_SALT` | yes | none | Link hash salt, same page. Signs the `user_id` in the wall link. |
-| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key, Postback page under Incentive tools. |
+| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key, from the Postback section of your offerwall. |
 | `MOONETIX_STORE_FILE` | no | `.data/moonetix-store.json` | Where the JSON file store keeps balances in development. |
 | `MOONETIX_FLOATING_BUTTON` | no | `on` | `off` hides the floating "Earn coins" button; `embed.js` still loads for pop-up links. |
 | `MOONETIX_DEMO_USER` | no | unset | `allow` lets the demo user run under `NODE_ENV=production`, for a local `npm start` only. |
@@ -46,7 +46,7 @@ npm run dev
 
 Open http://localhost:3000/earn. You are signed in as a demo user. The iframe stays blank on localhost (the wall only loads in frames on https pages of the website you registered), so use the "open it in a new tab" link on the page.
 
-Then register this postback URL on the Postback page of your dashboard:
+Then register this postback URL in the Postback section of your offerwall:
 
 ```
 https://yoursite.com/api/moonetix/postback?tx={transaction_id}&user={user_id}&reward={reward}&status={status}&hash={hash}
@@ -154,7 +154,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 
 From the Moonetix dashboard, once your route is reachable over the internet (deployed, or through a tunnel):
 
-1. Go to Offerwalls, your offerwall, Integration, and click **Send a test postback**, or use the Postback page.
+1. Go to Offerwalls, your offerwall, Integration, and click **Send a test postback**, or use the Postback section.
 2. Send one with status 1 and one with status 2.
 3. Test transaction IDs start with `test_`. The route answers `200` and logs them without crediting.
 4. Every attempt and your server's answer is listed under Reports, Postbacks.

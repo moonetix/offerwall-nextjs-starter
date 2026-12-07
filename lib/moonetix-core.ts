@@ -46,7 +46,7 @@ export type Postback = { tx: string; user: string; reward: string; status: strin
 const KEYS = ['tx', 'user', 'reward', 'status', 'hash'] as const;
 
 /**
- * Reads the five parameters of the postback URL registered on the Postback page:
+ * Reads the five parameters of the postback URL registered in the Postback section of your offerwall:
  * ?tx={transaction_id}&user={user_id}&reward={reward}&status={status}&hash={hash}
  * Each one must appear exactly once. A missing or repeated parameter returns null.
  */

@@ -1,4 +1,4 @@
-// Moonetix postback endpoint. Register this URL on the Postback page of your dashboard:
+// Moonetix postback endpoint. Register this URL in the Postback section of your offerwall:
 //
 //   https://yoursite.com/api/moonetix/postback?tx={transaction_id}&user={user_id}&reward={reward}&status={status}&hash={hash}
 //
